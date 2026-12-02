@@ -8,9 +8,9 @@
 
 | Name | Roll Number |
 |---|---|
-| [Member name] | 25i-3013 |
-| [Member name] | 25i-3170 |
-| [Member name] | 25i-1004 |
+| Zaigham Abbas | 25i-3013 |
+| Ibrahim Arif| 25i-3170 |
+| Dayyan Abdullah | 25i-1004 |
 
 ## Project Overview
 
